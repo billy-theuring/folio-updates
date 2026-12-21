@@ -6,6 +6,15 @@
 <description>Folio updates</description>
 <language>en</language>
 <item>
+<title>Version 1.2 (202612211214)</title>
+<pubDate>Mon, 21 Dec 2026 12:16:40 -0700</pubDate>
+<sparkle:version>202612211214</sparkle:version>
+<sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Folio can now send crash reports and has Help &gt; Report a Bug</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202612211214.zip" length="6056899" type="application/octet-stream" sparkle:edSignature="eZuWzGFNQKflNdJY4HaiJIW65BgmfJEqDc/u+Ms40YJz5K+R/kZx0RbgPRo42eXtI8ejxaXF2BKOH3QN/b7MAQ=="/>
+</item>
+<item>
 <title>Version 1.1 (202612201935)</title>
 <pubDate>Sun, 20 Dec 2026 19:49:59 -0700</pubDate>
 <sparkle:version>202612201935</sparkle:version>
