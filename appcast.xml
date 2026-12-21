@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Folio</title>
+<link>https://raw.githubusercontent.com/billy-theuring/folio-updates/main/appcast.xml</link>
+<description>Folio updates</description>
+<language>en</language>
+<item>
+<title>Version 1.1 (202612201935)</title>
+<pubDate>Sun, 20 Dec 2026 19:49:59 -0700</pubDate>
+<sparkle:version>202612201935</sparkle:version>
+<sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Folio now updates itself: new versions appear here automatically. Also adds the picture shape lock.</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202612201935.zip" length="6017276" type="application/octet-stream" sparkle:edSignature="IRyyJ6I/E/TeP7aeYB4eIRLBeNRdPXE3+Bi8XpIBBcWLbK2VTYIcPgi2Qx0OOido2d0toZ1RxD4/OapFjypFBg=="/>
+</item>
+</channel>
+</rss>
