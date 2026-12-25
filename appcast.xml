@@ -6,6 +6,15 @@
 <description>Folio updates</description>
 <language>en</language>
 <item>
+<title>Version 1.3 (202612250945)</title>
+<pubDate>Fri, 25 Dec 2026 09:51:58 -0700</pubDate>
+<sparkle:version>202612250945</sparkle:version>
+<sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Redline contracts with your own name, true redaction, compare two PDFs, make scans searchable, and reduce file size.</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202612250945.zip" length="6460179" type="application/octet-stream" sparkle:edSignature="Y3/sylwuqFoFLpS0jbRcLcncq0yatLXr/kG1nAUBryT6c4Mpr7U0r3flKvc0RVrVweykKkGpSPaHOp50YU8BCQ=="/>
+</item>
+<item>
 <title>Version 1.2 (202612211214)</title>
 <pubDate>Mon, 21 Dec 2026 12:16:40 -0700</pubDate>
 <sparkle:version>202612211214</sparkle:version>
