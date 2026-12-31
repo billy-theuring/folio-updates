@@ -6,6 +6,15 @@
 <description>Folio updates</description>
 <language>en</language>
 <item>
+<title>Version 1.4 (202612311624)</title>
+<pubDate>Thu, 31 Dec 2026 16:26:50 -0700</pubDate>
+<sparkle:version>202612311624</sparkle:version>
+<sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Opens, fills and saves Adobe-only forms that used to show &quot;Please wait&quot;. New: Sign with Certificate (Sign menu). Redaction is safer: marked pages are saved as pictures in a new PDF, so removed words don&#x27;t stay in the file. After redacting, look over every page before you share it.</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202612311624.zip" length="8170995" type="application/octet-stream" sparkle:edSignature="H0IoePJ+z5KKPy07T91JrmmaOfYkVnABKxfRjfaf2VSBVK089PXxYJZsNy/Z3bbt1sJ0IWBPhRTtXiOK5rk8Bg=="/>
+</item>
+<item>
 <title>Version 1.3 (202612250945)</title>
 <pubDate>Fri, 25 Dec 2026 09:51:58 -0700</pubDate>
 <sparkle:version>202612250945</sparkle:version>
