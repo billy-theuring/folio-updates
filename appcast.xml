@@ -6,6 +6,15 @@
 <description>Folio updates</description>
 <language>en</language>
 <item>
+<title>Version 1.4.2 (202612311945)</title>
+<pubDate>Thu, 31 Dec 2026 19:49:16 -0700</pubDate>
+<sparkle:version>202612311945</sparkle:version>
+<sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>New in the Help menu: Leave a Tip, for anyone who wants to help keep Folio free. It is optional, and everything in Folio works the same either way.</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202612311945.zip" length="8220272" type="application/octet-stream" sparkle:edSignature="oWDZM3FRD8IAj9GCAJVuFmKPDyNc/1447dOQIlHWpy7ZCcsym5zuUDumSiGOIVkxMOZyW+UY4eIiQSvLZaqtBQ=="/>
+</item>
+<item>
 <title>Version 1.4.1 (202612311642)</title>
 <pubDate>Thu, 31 Dec 2026 18:46:04 -0700</pubDate>
 <sparkle:version>202612311642</sparkle:version>
