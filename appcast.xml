@@ -6,6 +6,15 @@
 <description>Folio updates</description>
 <language>en</language>
 <item>
+<title>Version 1.4.1 (202612311642)</title>
+<pubDate>Thu, 31 Dec 2026 18:46:04 -0700</pubDate>
+<sparkle:version>202612311642</sparkle:version>
+<sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Folio now asks before you fill in a box on a PDF that is already signed, because that can break the signature. Words typed in Adobe-only forms are no longer autocorrected. Folio for iPhone now has the same version number.</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202612311642.zip" length="8214170" type="application/octet-stream" sparkle:edSignature="9fN4wfxIot2ZmxJkSBWKCd04LM0IWRGTdZGxWFgFsyhce4clDcaMwKtxaEPsynUpLxBMta+qaLMideuSBPfrAA=="/>
+</item>
+<item>
 <title>Version 1.4 (202612311624)</title>
 <pubDate>Thu, 31 Dec 2026 16:26:50 -0700</pubDate>
 <sparkle:version>202612311624</sparkle:version>
