@@ -6,6 +6,15 @@
 <description>Folio updates</description>
 <language>en</language>
 <item>
+<title>Version 1.4.3 (202701010914)</title>
+<pubDate>Fri, 01 Jan 2027 09:16:41 -0700</pubDate>
+<sparkle:version>202701010914</sparkle:version>
+<sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<p>Clicking an email or web address while redlining or highlighting no longer opens it. Use Select to follow links.</p>]]></description>
+<enclosure url="https://raw.githubusercontent.com/billy-theuring/folio-updates/main/updates/Folio-202701010914.zip" length="8223466" type="application/octet-stream" sparkle:edSignature="3eVQI54VtYer7QAY5/QnPT4p9P18oTSoSdUGCZHqszkjwkuQPHmxOcuIldd8TGBoUQECiAB/FuSE9J+YBZEjCg=="/>
+</item>
+<item>
 <title>Version 1.4.2 (202612311945)</title>
 <pubDate>Thu, 31 Dec 2026 19:49:16 -0700</pubDate>
 <sparkle:version>202612311945</sparkle:version>
